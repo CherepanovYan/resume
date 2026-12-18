@@ -6,7 +6,7 @@ function render(){
  root.lang=lang;root.classList.toggle('dark',dark);
  document.title=(lang==='ru'?'Ян Черепанов':'Yan Cherepanov')+' — '+(life?(lang==='ru'?'Увлечения':'Interests'):'1C & Go');
  all(".gallery article").forEach(a=>a.querySelector("img").alt=a.querySelector("h3").innerText);
- if(!life)$('#cv').href='documents/resume/Yan-'+lang.toUpperCase()+'.pdf';
+ if(!life)$('#cv').href='documents/resume/Cherepanov_Yan_'+lang.toUpperCase()+'.pdf';
  $('#theme').setAttribute('aria-pressed',dark);
  $('#theme path').setAttribute('d',dark?'M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2':'M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z');
  try{localStorage.lang=lang;localStorage.theme=dark?'dark':'light'}catch{}
