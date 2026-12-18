@@ -1,0 +1,66 @@
+:root{--bg:#fff;--fg:#15161a;--sub:#5f6570;--line:#e4e6eb;--blue:#315cf5}
+.dark{--bg:#13151a;--fg:#f7f8fb;--sub:#b6bcc8;--line:#343840;--blue:#8baaff;color-scheme:dark}
+html[lang=ru] [lang=en],html[lang=en] [lang=ru],#menu{display:none}
+body,dialog{background:var(--bg);color:var(--fg);font-family:Arial,sans-serif}
+.container{max-width:1180px;width:89%;padding:0}
+a,button{background:none;color:inherit;text-decoration:none;border:0;padding:0;font-weight:500;transition:.2s}
+button:hover,a:hover,.index-page .home,.life-page .life,i,section a{color:var(--blue)}
+header{height:92px;position:relative;z-index:4}
+.logo{font-size:30px;font-weight:800;letter-spacing:-2px}i,em{font-style:normal}
+nav{display:flex;gap:clamp(20px,3vw,46px);font-size:16px}
+#theme{border:1px solid var(--line);border-radius:50%;width:40px;height:40px}
+svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+section{padding:76px 0;border-bottom:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:58% 40%;gap:2%;align-items:center;padding:53px 0 70px}
+.portrait{aspect-ratio: .95;position:relative}
+.portrait img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:26px;filter:grayscale(100%);background:#ccc}
+.arrow{position:absolute;left:-24%;top:17%;width:31%;height:auto;color:var(--blue);stroke-width:3.5;transform:rotate(5deg)}
+small{display:flex;gap:11px;align-items:center;font-size:15px}
+small b{background:#20b374;width:9px;height:9px;border-radius:100%;box-shadow:0 0 0 5px #20b37419;margin-left:5px}
+h1,h2,h3{font-weight:600;letter-spacing:-.05em}
+h1{font-size:min(8.65vw,114px);line-height:.95;margin:29px 0 24px;letter-spacing:-.071em}
+html[lang=en] h1{font-size:min(8vw,105px)}
+h3{font-size:clamp(17px,1.72vw,24px);letter-spacing:-.033em}
+em{color:#999;margin:0 5px;font-weight:400}
+p{color:var(--sub);font-size:18px;line-height:1.55;max-width:740px;margin:18px 0 30px}
+.hero p{max-width:485px}
+.actions,.actions a,.primary{display:flex;align-items:center;gap:11px;flex-wrap:wrap}
+.actions a,.primary,
+.primary,.actions .primary{background:#315cf5;color:white;border-color:#315cf5}
+.actions a:hover,.primary:hover{transform:translateY(-2px);border-color:var(--blue)}
+
+
+
+
+
+
+h2{font-size:clamp(36px,4vw,58px);margin-bottom:32px}
+
+
+
+
+
+.teaser,.gallery,form{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.teaser img,.gallery img{width:100%;aspect-ratio:1.6;object-fit:cover;border-radius:18px}
+.gallery{align-items:start;margin:45px 0}.gallery button{width:100%;cursor:zoom-in}.gallery img{aspect-ratio:1.26}.gallery h3{margin-top:20px}.gallery button:hover{opacity:.85}
+dialog{border:none;border-radius:18px;padding:14px;width:min(82vw,650px)}dialog img{width:100%;height:60vh;object-fit:contain}dialog::backdrop{background:#10141bad}dialog button{font-size:26px;padding:5px 12px}
+form{gap:16px;max-width:720px}label{grid-column:1/-1}input,textarea{width:100%;display:block;padding:12px;background:transparent;color:inherit;border:1px solid var(--line);border-radius:10px;margin-top:8px}form p,footer{font-size:14px;color:var(--sub);margin:0}form button{justify-self:start}footer{padding:35px 0!important;gap:14px}
+@media(max-width:980px){
+.container{width:92%}.actions a{padding:13px;font-size:14px}.hero p{font-size:16px}.arrow{top:8%}nav{gap:14px;font-size:14px}}
+@media(max-width:800px){
+.container{width:89%}header{height:72px}#menu{display:block;font-size:23px}nav{display:none;position:absolute;top:100%;background:var(--bg);width:100%;padding:20px;border:1px solid var(--line);border-radius:16px;font-size:17px}nav.open{display:grid}
+.hero,.gallery,.teaser,form{grid-template-columns:1fr;gap:30px}.hero{padding:32px 0}.portrait{aspect-ratio:1.16}.arrow{display:none}h1{font-size:15.8vw;margin:22px 0}html[lang=en] h1{font-size:15vw}h3{font-size:clamp(15px,4vw,22px)}em{margin:0 1px}
+
+section{padding:45px 0}p{font-size:16px}.actions{gap:8px}.actions a{gap:5px;padding:13px 10px;font-size:13px}.actions svg{width:17px}.gallery{gap:28px}form{gap:14px}}
+.primary svg{fill:currentColor}html[lang=ru] h1 i{margin-left:-.20em}
+
+
+#development{display:grid;grid-template-columns:1fr 1fr;gap:8%}
+#development h2{margin-bottom:18px;color:var(--blue)}
+#development p{margin:0;line-height:1.65}
+@media(max-width:800px){
+ #development{grid-template-columns:1fr;gap:32px}
+ #development h2{margin-bottom:10px}
+}
+
+.gallery img[src="assets/images/gallery/snow.webp"]{object-position:center 20%}
